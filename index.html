@@ -4,245 +4,298 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>مِساحة للتصميم الداخلي</title>
-<meta name="claude:search" content="نموذج موقع لاستوديو تصميم داخلي وديكور باللغة العربية. يمرّر الزائر الصفحة فيرى غرفة خرسانية فارغة تتشطب ثم تتأثث خطوة بخطوة مع السكرول، ثم أقسام الخدمات والأعمال ومقارنة قبل وبعد وخطوات العمل والتواصل. أسلوب هادئ بألوان الجص والبلوط والترافرتين، يشبه مواقع السرد بالتمرير مثل صفحات أبل.">
+<meta name="claude:search" content="نموذج موقع لاستوديو تصميم داخلي وديكور باللغة العربية. يمرّر الزائر الصفحة فيرى غرفة خرسانية فارغة تتشطب ثم تتأثث كأنها فيلم يتحرك مع السكرول، مع نصوص تظهر في أماكن مختلفة، ثم لوحة خامات وأعمال بمقارنة قبل وبعد وخدمات وخطوات عمل وتواصل. أسلوب داكن فاخر بألوان الجوز والبلوط والترافرتين، يشبه مواقع السرد بالتمرير.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
 <style>
-/* VOICE occasion: a quiet, confident interior studio; few hues, air, fine detail
-   IDEA the room itself is the brochure: a bare concrete shell that finishes and furnishes as you scroll
-   PICTURE full-bleed sticky canvas scrubbed frame by frame, captions in the dark side of the light
-   COLOUR plaster white ground, walnut ink, oak accent, travertine support; walnut night
-   TYPE Alexandria for display, IBM Plex Sans Arabic for text
-   LAYOUT laptop: captions on the right over a side shade; phone: frame pans across the room, captions at the bottom */
-:root{color-scheme:light dark;--bg:light-dark(#f8f5f1,#141110);--ink:light-dark(#1f1a16,#efe8e0);--mute:light-dark(#6b6159,#b3a89c);--oak:light-dark(#9a6534,#d29a62);--trav:light-dark(#ebe3d8,#221d19);--line:light-dark(#ddd3c6,#332c26);--deep:#1b1613}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* VOICE occasion: a quiet luxury interior studio, cinematic and calm
+   IDEA a short film of one room being built, then the studio's monograph: material board, work, method
+   PICTURE the scrubbed film full-bleed; below it a board of real material swatches and large photographs
+   COLOUR walnut-black ground, plaster ink, oak accent, one travertine band for rhythm
+   TYPE Alexandria, light against bold in every headline; IBM Plex Sans Arabic for text
+   LAYOUT captions move between sides of the frame; editorial 12-column grid below; phone stacks */
+:root{color-scheme:dark;--bg:#12100e;--bg2:#1b1815;--ink:#f1ebe3;--mute:#a99e92;--oak:#cf9a62;--line:rgba(241,235,227,.13);--trav:#e9e1d5;--tink:#1d1915}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Alexandria,"IBM Plex Sans Arabic",sans-serif;font-weight:600;line-height:1.2;margin:0;text-wrap:balance}
-a{color:inherit}
-img{max-width:100%;display:block}
-.band{padding-block:clamp(56px,8vw,112px);padding-inline:max(5vw,16px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Alexandria,"IBM Plex Sans Arabic",sans-serif;margin:0;line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
+.lt{font-weight:300}.bd{font-weight:700}
+a{color:inherit}img{max-width:100%;display:block}
+.band{padding-block:clamp(72px,10vw,150px);padding-inline:max(5vw,16px)}
 .wrap{max-width:1240px;margin-inline:auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;background:var(--oak);color:#fff;text-decoration:none;font-weight:600;font-size:16px;border:1px solid transparent;transition:transform .2s,background .2s}
-.btn:hover{transform:translateY(-1px)}
-.btn:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--oak);outline-offset:3px}
-.btn.ghost{background:transparent;border-color:currentColor;color:inherit}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;background:var(--oak);color:#1a120a;text-decoration:none;font-weight:600;font-size:16px;border:1px solid transparent;transition:transform .25s,background .25s,color .25s}
+.btn:hover{transform:translateY(-2px);background:#e0ae78}
+.btn.ghost{background:transparent;border-color:rgba(241,235,227,.5);color:var(--ink)}
+.btn.ghost:hover{background:rgba(241,235,227,.1)}
+a:focus-visible,input:focus-visible{outline:2px solid var(--oak);outline-offset:4px}
+.js [data-r]{opacity:0;transform:translateY(34px);filter:blur(8px);transition:opacity 1s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform 1.1s cubic-bezier(.2,.7,.2,1) var(--d,0s),filter 1s ease var(--d,0s)}
+.js [data-r].in{opacity:1;transform:none;filter:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js [data-r]{opacity:1;transform:none;filter:none}}
 </style>
 </head>
 <body>
 
 <style>
-.nav{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(5vw,16px);color:#fff;transition:background .3s,color .3s,box-shadow .3s}
-.nav.solid{background:color-mix(in srgb,var(--bg) 94%,transparent);color:var(--ink);box-shadow:0 1px 0 var(--line);backdrop-filter:blur(8px)}
+.nav{position:fixed;inset:0 0 auto 0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px max(5vw,16px);transition:background .4s,box-shadow .4s}
+.nav.solid{background:rgba(18,16,14,.86);box-shadow:0 1px 0 var(--line);backdrop-filter:blur(10px)}
 .logo{font:700 22px/1 Alexandria,sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px}
-.logo i{width:14px;height:22px;border:2px solid currentColor;border-radius:8px 8px 2px 2px}
-.links{display:flex;gap:clamp(16px,2.4vw,32px);align-items:center;font-size:15px}
-.links a{text-decoration:none;opacity:.9}
-.links a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
-.nav .btn{min-height:40px;padding:0 18px;font-size:14px}
+.logo i{width:13px;height:21px;border:2px solid currentColor;border-radius:8px 8px 2px 2px}
+.links{display:flex;gap:clamp(18px,2.6vw,36px);align-items:center;font-size:15px}
+.links a{text-decoration:none;opacity:.85;transition:opacity .2s}
+.links a:hover{opacity:1}
+.nav .btn{min-height:42px;padding:0 20px;font-size:14px}
 @media(max-width:760px){.links a:not(.btn){display:none}}
 </style>
 <header class="nav" id="nav">
   <a class="logo" href="#story"><i></i>مِساحة</a>
   <nav class="links" aria-label="القائمة">
-    <a href="#studio">الاستوديو</a>
-    <a href="#work">أعمالنا</a>
-    <a href="#process">طريقتنا</a>
+    <a href="#about">الاستوديو</a><a href="#work">أعمالنا</a><a href="#services">خدماتنا</a><a href="#process">طريقتنا</a>
     <a class="btn" href="#contact">احجز استشارة</a>
   </nav>
 </header>
 
 <style>
-.story{position:relative;height:540svh;background:var(--deep)}
-.stage{position:sticky;top:0;height:100svh;overflow:hidden;background:var(--deep)}
+.story{position:relative;height:640svh;background:var(--bg)}
+.stage{position:sticky;top:0;height:100svh;overflow:hidden;background:#0d0b0a}
 #cv{position:absolute;inset:0;width:100%;height:100%;display:block}
-.shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(to left,rgba(18,13,9,.62),rgba(18,13,9,.18) 46%,transparent 70%),linear-gradient(to top,rgba(18,13,9,.55),transparent 28%)}
-.caps{position:absolute;inset:0;pointer-events:none}
-.cap{position:absolute;inset-inline-start:max(5vw,16px);bottom:clamp(120px,22vh,220px);max-width:540px;color:#fff;opacity:0;will-change:opacity,transform}
-.cap h1{font-size:clamp(36px,5vw,60px);line-height:1.12;letter-spacing:-.01em}
-.cap h2{font-size:clamp(30px,3.6vw,46px)}
-.cap p{margin:14px 0 0;font-size:clamp(16px,1.4vw,18px);color:rgba(255,255,255,.86);max-width:44ch}
-.cap .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;pointer-events:auto}
-.cap .btn.ghost{color:#fff}
-.hint{display:inline-flex;align-items:center;gap:10px;margin-top:28px;font-size:14px;color:rgba(255,255,255,.8)}
+.vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 90% at 50% 45%,transparent 55%,rgba(10,8,6,.45)),linear-gradient(to top,rgba(10,8,6,.5),transparent 24%),linear-gradient(to bottom,rgba(10,8,6,.45),transparent 16%)}
+#veil{position:absolute;inset:0;background:#100d0b;opacity:0;pointer-events:none}
+.cap{position:absolute;color:#fff;pointer-events:none;will-change:transform;max-width:min(640px,86vw)}
+.cap::before{content:"";position:absolute;inset:-35% -30%;z-index:-1;background:radial-gradient(closest-side,rgba(12,9,7,.5),rgba(12,9,7,.22) 60%,transparent);opacity:var(--o,0)}
+.cap h2{font-size:clamp(40px,5.6vw,88px)}
+.cap .ln{display:block}
+.cap .w{display:inline-block;opacity:0;will-change:transform,opacity}
+.cap p{margin:18px 0 0;font-size:clamp(16px,1.3vw,18px);color:rgba(255,255,255,.85);max-width:40ch}
+.cap .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;justify-content:center}
+.p-hero{inset-inline:max(5vw,16px);bottom:clamp(80px,13vh,140px);max-width:none;text-align:center}
+.p-hero h1{font-size:clamp(64px,12.5vw,232px);line-height:.95;letter-spacing:-.03em}
+.p-hero h1 .ln{display:inline}
+.p-hero .kick{margin:0 0 10px;font-size:clamp(15px,1.3vw,19px);color:rgba(255,255,255,.85)}
+.p-hero p{max-width:none}
+.hint{display:inline-flex;align-items:center;gap:10px;margin-top:22px;font-size:14px;color:rgba(255,255,255,.8)}
 .hint i{width:18px;height:28px;border:1.5px solid currentColor;border-radius:10px;position:relative}
 .hint i::after{content:"";position:absolute;top:6px;left:50%;width:2px;height:6px;margin-left:-1px;background:currentColor;border-radius:2px;animation:hint 1.6s ease-in-out infinite}
 @keyframes hint{0%{transform:translateY(0);opacity:1}100%{transform:translateY(9px);opacity:0}}
-.steps{position:absolute;inset-inline:max(5vw,16px);bottom:clamp(28px,5vh,48px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 16px;color:rgba(255,255,255,.55);font-size:14px;max-width:560px}
-.steps span{transition:color .3s}
-.steps span.on{color:#fff}
-.steps .track{grid-column:1/-1;height:2px;background:rgba(255,255,255,.22);border-radius:2px;overflow:hidden}
-.steps .track b{display:block;height:100%;width:0;background:#e2b07c}
-.load{position:absolute;top:84px;inset-inline-end:max(5vw,16px);font-size:13px;color:rgba(255,255,255,.75);transition:opacity .5s}
+.p-r{inset-inline-start:max(6vw,16px);top:34%}
+.p-l{inset-inline-end:max(6vw,16px);top:17%}
+.p-rb{inset-inline-start:max(6vw,16px);bottom:17%}
+.p-c{inset-inline:max(5vw,16px);top:30%;max-width:none;text-align:center}
+.p-c p{margin-inline:auto}
+.steps{position:absolute;inset-inline-end:max(5vw,16px);bottom:clamp(26px,4.5vh,44px);width:min(360px,60vw);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 12px;color:rgba(255,255,255,.5);font-size:13px}
+.steps span{transition:color .4s}.steps span.on{color:#fff}
+.steps .track{grid-column:1/-1;height:2px;background:rgba(255,255,255,.2);border-radius:2px;overflow:hidden}
+.steps .track b{display:block;height:100%;width:0;background:var(--oak)}
+.load{position:absolute;top:84px;inset-inline-end:max(5vw,16px);font-size:13px;color:rgba(255,255,255,.75);transition:opacity .6s}
 @media(max-width:760px){
-  .shade{background:linear-gradient(to top,rgba(18,13,9,.78),rgba(18,13,9,.25) 48%,transparent 66%),linear-gradient(to bottom,rgba(18,13,9,.35),transparent 18%)}
-  .cap{bottom:96px;inset-inline-end:16px}
-  .steps{bottom:28px}
+  .story{height:560svh}
+  .p-hero{bottom:96px}
+  .p-r{top:96px;inset-inline-end:16px}
+  .p-l{top:auto;bottom:96px;inset-inline-start:16px}
+  .p-rb{top:96px;bottom:auto;inset-inline-end:16px}
+  .p-c{top:24%}
+  .steps{inset-inline:16px;width:auto;bottom:26px}
 }
 </style>
 <section class="story" id="story" aria-label="جولة في غرفة تتحول من هيكل خرساني إلى صالة مؤثثة">
   <div class="stage">
     <canvas id="cv" aria-hidden="true"></canvas>
-    <div class="shade"></div>
-    <div class="caps">
-      <div class="cap" data-a="-1" data-b=".12">
-        <h1>نصمم المساحة قبل أن تُبنى</h1>
-        <p>استوديو تصميم داخلي وديكور للمنازل والمساحات التجارية. مرّر لترى الغرفة تكتمل أمامك.</p>
-        <span class="hint"><i></i>مرّر للأسفل</span>
-      </div>
-      <div class="cap" data-a=".16" data-b=".33">
-        <h2>كل مساحة تبدأ من فكرة</h2>
-        <p>نقرأ المكان والضوء والمقاسات قبل أول خط في المخطط.</p>
-      </div>
-      <div class="cap" data-a=".37" data-b=".52">
-        <h2>خامات تُختار بعناية</h2>
-        <p>خشب البلوط، حجر الترافرتين، وإضاءة مخفية تُكمل التفاصيل.</p>
-      </div>
-      <div class="cap" data-a=".57" data-b=".78">
-        <h2>تفاصيل تشبهك</h2>
-        <p>كل قطعة أثاث مختارة لتناسب طريقة عيشك واستقبالك لضيوفك.</p>
-      </div>
-      <div class="cap" data-a=".85" data-b="9">
-        <h2>مساحتك، كما تخيّلتها</h2>
-        <p>من الهيكل الخام إلى آخر قطعة ديكور، نستلم التصميم والتنفيذ معك.</p>
-        <div class="btns"><a class="btn" href="#contact">ابدأ مشروعك</a><a class="btn ghost" href="#work">شاهد أعمالنا</a></div>
-      </div>
+    <div class="vig"></div>
+    <div id="veil"></div>
+    <div class="cap p-hero" data-a="-1" data-b=".1">
+      <p class="kick sw">استوديو مِساحة للتصميم الداخلي والديكور</p>
+      <h1><span class="ln bd">سكني</span> <span class="ln lt">وتجاري</span></h1>
+      <span class="hint sw"><i></i>مرّر لترى الغرفة تكتمل</span>
     </div>
-    <div class="steps" aria-hidden="true">
-      <span class="on">الهيكل</span><span>التشطيب</span><span>التأثيث</span>
-      <i class="track"><b id="bar"></b></i>
+    <div class="cap p-r" data-a=".14" data-b=".32">
+      <h2><span class="ln lt">كل مساحة</span><span class="ln bd">تبدأ من فكرة.</span></h2>
+      <p class="sw">نقرأ المكان والضوء والمقاسات قبل أول خط في المخطط.</p>
     </div>
-    <div class="load" id="load">تجهيز المشهد 0٪</div>
+    <div class="cap p-l" data-a=".35" data-b=".52">
+      <h2><span class="ln bd">خامات</span><span class="ln lt">تُختار بعناية.</span></h2>
+      <p class="sw">خشب البلوط، حجر الترافرتين، وإضاءة مخفية تكمل التفاصيل.</p>
+    </div>
+    <div class="cap p-rb" data-a=".57" data-b=".8">
+      <h2><span class="ln lt">تفاصيل</span><span class="ln bd">تشبهك.</span></h2>
+      <p class="sw">كل قطعة مختارة لتناسب طريقة عيشك واستقبالك لضيوفك.</p>
+    </div>
+    <div class="cap p-c" data-a=".88" data-b="9">
+      <h2><span class="ln lt">مساحتك،</span><span class="ln bd">كما تخيّلتها.</span></h2>
+      <p class="sw">من الهيكل الخام إلى آخر قطعة ديكور، نصمم وننفذ معك.</p>
+      <div class="btns sw"><a class="btn" href="#contact">ابدأ مشروعك</a><a class="btn ghost" href="#work">شاهد أعمالنا</a></div>
+    </div>
+    <div class="steps" aria-hidden="true"><span class="on">الهيكل</span><span>التشطيب</span><span>التأثيث</span><i class="track"><b id="bar"></b></i></div>
+    <div class="load" id="load">تجهيز المشهد ٠٪</div>
   </div>
 </section>
 
 <style>
-.studio{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start}
-.studio h2{font-size:clamp(30px,3.4vw,44px)}
-.studio .lead{margin:20px 0 0;font-size:18px;color:var(--mute);max-width:52ch}
-.svc{list-style:none;margin:0;padding:0;display:grid;gap:0}
-.svc li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 20px;padding:20px 0;border-top:1px solid var(--line)}
-.svc li:last-child{border-bottom:1px solid var(--line)}
-.svc b{font:600 18px/1.4 Alexandria,sans-serif}
-.svc span{grid-column:2;color:var(--mute);font-size:15px}
-.svc em{grid-row:span 2;font-style:normal;width:40px;height:40px;border-radius:50%;background:var(--trav);display:grid;place-items:center;color:var(--oak)}
-.svc svg{width:20px;height:20px}
-@media(max-width:820px){.studio{grid-template-columns:minmax(0,1fr)}}
+.about{text-align:center;position:relative}
+.about h2{font-size:clamp(38px,5.4vw,80px);max-width:16ch;margin-inline:auto}
+.about .u{position:relative;display:inline-block}
+.about .u svg{position:absolute;inset-inline:-4%;bottom:-.18em;width:108%;height:.32em;overflow:visible}
+.about .u path{fill:none;stroke:var(--oak);stroke-width:3;stroke-linecap:round;stroke-dasharray:420;stroke-dashoffset:420;transition:stroke-dashoffset 1.4s cubic-bezier(.6,.1,.2,1) .6s}
+.about .in .u path,.about h2.in .u path{stroke-dashoffset:0}
+.about .lead{max-width:52ch;margin:28px auto 0;color:var(--mute);font-size:clamp(17px,1.4vw,19px)}
+.board{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(12px,1.6vw,22px);margin-top:clamp(56px,7vw,96px);text-align:start}
+.swatch{aspect-ratio:3/4;border-radius:4px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06),0 18px 40px -18px rgba(0,0,0,.7);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.board figure{margin:0}
+.board figure:hover .swatch{transform:translateY(-8px)}
+.board figcaption{margin-top:14px;display:grid}
+.board b{font:600 17px/1.4 Alexandria,sans-serif}
+.board span{font-size:14px;color:var(--mute)}
+.oak{background:repeating-linear-gradient(90deg,#b4804c 0 13px,#8d5f33 13px 15px),#a87442;background-blend-mode:multiply}
+.trav{background:linear-gradient(172deg,transparent 30%,rgba(160,140,110,.25) 31%,transparent 33%,transparent 62%,rgba(160,140,110,.2) 63%,transparent 65%),radial-gradient(circle at 30% 20%,#efe6d8,#d9ccb8)}
+.plas{background:radial-gradient(120% 90% at 20% 10%,#f6f0e7,#ddd2c3)}
+.lin{background:repeating-linear-gradient(0deg,rgba(255,255,255,.08) 0 2px,transparent 2px 4px),repeating-linear-gradient(90deg,rgba(0,0,0,.06) 0 2px,transparent 2px 4px),#cdbca3}
+.brass{background:linear-gradient(135deg,#6e4620 0%,#c9934f 38%,#f0c98c 50%,#b07b3d 64%,#5e3b19 100%)}
+@media(max-width:820px){.board{grid-template-columns:repeat(3,minmax(0,1fr))}.board figure:nth-child(n+4){display:none}}
 </style>
-<section class="band" id="studio">
-  <div class="wrap studio">
-    <div>
-      <h2>استوديو يصمم المساحة كاملة، لا قطعة منها فقط</h2>
-      <p class="lead">نعمل مع الأفراد على منازلهم، ومع الشركات على مكاتبها ومحلاتها. نبدأ من زيارة الموقع، ونسلّمك مساحة جاهزة بتصميم واضح، وخامات معروفة، وتكلفة متفق عليها من البداية.</p>
+<section class="band about" id="about">
+  <div class="wrap">
+    <h2 data-r><span class="bd">مِساحة</span> <span class="lt">ليست مكتب ديكور</span> <span class="u lt">تقليدي<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14 C 50 4, 120 4, 197 11"/></svg></span></h2>
+    <p class="lead" data-r style="--d:.15s">نصمم المساحة وننفذها كاملة، من أول زيارة وقياس إلى آخر قطعة أثاث. للمنازل والمكاتب والمساحات التجارية، بخامات تعرفها وتلمسها قبل التنفيذ.</p>
+    <div class="board">
+      <figure data-r style="--d:.05s"><div class="swatch oak"></div><figcaption><b>بلوط طبيعي</b><span>الجدران والأسقف</span></figcaption></figure>
+      <figure data-r style="--d:.15s"><div class="swatch trav"></div><figcaption><b>ترافرتين</b><span>الأرضيات والطاولات</span></figcaption></figure>
+      <figure data-r style="--d:.25s"><div class="swatch plas"></div><figcaption><b>جص دافئ</b><span>تشطيب الجدران</span></figcaption></figure>
+      <figure data-r style="--d:.35s"><div class="swatch lin"></div><figcaption><b>كتان</b><span>الستائر والتنجيد</span></figcaption></figure>
+      <figure data-r style="--d:.45s"><div class="swatch brass"></div><figcaption><b>نحاس مطفي</b><span>الإضاءة والتفاصيل</span></figcaption></figure>
     </div>
-    <ul class="svc">
-      <li><em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 11l9-7 9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg></em><b>تصميم داخلي سكني</b><span>فلل وشقق ومجالس، من المخطط إلى الإضاءة والأثاث.</span></li>
-      <li><em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M8 7h2M14 7h2M8 11h2M14 11h2M10 21v-4h4v4"/></svg></em><b>مكاتب ومساحات تجارية</b><span>مكاتب، معارض، ومطاعم بهوية تعكس العلامة التجارية.</span></li>
-      <li><em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 18v-5a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v5"/><path d="M2 18h20M6 10V7a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v3"/></svg></em><b>ديكور وتنسيق أثاث</b><span>اختيار القطع والألوان والإكسسوارات لمساحة قائمة.</span></li>
-      <li><em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 20h16M6 20V9l6-5 6 5v11"/><path d="M10 13h4v7h-4z"/></svg></em><b>إشراف وتنفيذ</b><span>متابعة المقاولين والتشطيب حتى التسليم النهائي.</span></li>
-    </ul>
   </div>
 </section>
 
 <style>
-.work{background:var(--trav)}
-.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 32px;margin-bottom:32px}
-.head h2{font-size:clamp(30px,3.4vw,44px)}
-.head p{margin:0;color:var(--mute);max-width:46ch}
-.ba{position:relative;aspect-ratio:16/9;border-radius:6px;overflow:hidden;--x:50%;background:#2a2420}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 40px;margin-bottom:clamp(32px,4vw,56px)}
+.head h2{font-size:clamp(40px,5vw,76px)}
+.head p{margin:0;color:var(--mute);max-width:42ch}
+.ba{position:relative;aspect-ratio:21/9;border-radius:4px;overflow:hidden;--x:50%;background:#2a2420}
 .ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .ba .before{clip-path:inset(0 0 0 var(--x))}
 .ba input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
-.ba .handle{position:absolute;top:0;bottom:0;left:var(--x);width:2px;margin-left:-1px;background:#fff;pointer-events:none}
-.ba .handle::after{content:"";position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.25);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231f1a16' stroke-width='2'%3E%3Cpath d='M9 7l-5 5 5 5M15 7l5 5-5 5'/%3E%3C/svg%3E");background-size:22px;background-position:center;background-repeat:no-repeat}
-.ba .tag{position:absolute;top:16px;padding:4px 14px;border-radius:999px;background:rgba(20,15,12,.62);color:#fff;font-size:14px;pointer-events:none}
-.ba .tb{right:16px}.ba .ta{left:16px}
-.ba-cap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;margin:12px 0 40px;font-size:15px;color:var(--mute)}
-.ba-cap b{color:var(--ink);font-weight:600}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
-.grid figure{margin:0}
-.grid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:#2a2420}
-.grid figcaption{margin-top:12px;display:grid}
-.grid figcaption b{font:600 17px/1.4 Alexandria,sans-serif}
-.grid figcaption span{font-size:14px;color:var(--mute)}
-.note{margin:28px 0 0;font-size:13px;color:var(--mute)}
-@media(max-width:820px){.grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.grid figure:first-child{grid-column:1/-1}}
-@media(max-width:520px){.grid{grid-template-columns:minmax(0,1fr)}.ba{aspect-ratio:4/3}}
+.ba .handle{position:absolute;top:0;bottom:0;left:var(--x);width:1px;background:rgba(255,255,255,.9);pointer-events:none}
+.ba .handle::after{content:"";position:absolute;top:50%;left:50%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;border:1px solid rgba(255,255,255,.9);background:rgba(18,16,14,.35) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='1.6'%3E%3Cpath d='M9 7l-5 5 5 5M15 7l5 5-5 5'/%3E%3C/svg%3E") center/22px no-repeat;backdrop-filter:blur(6px)}
+.ba .tag{position:absolute;top:20px;font:300 clamp(18px,2vw,26px)/1 Alexandria,sans-serif;color:#fff;pointer-events:none;text-shadow:0 2px 14px rgba(0,0,0,.4)}
+.ba .tb{right:24px}.ba .ta{left:24px}
+.gal{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(14px,1.8vw,24px);margin-top:clamp(14px,1.8vw,24px)}
+.tile{position:relative;margin:0;overflow:hidden;border-radius:4px;background:#2a2420}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.tile:hover img{transform:scale(1.05)}
+.tile figcaption{position:absolute;inset:auto 0 0 0;padding:60px 24px 20px;background:linear-gradient(to top,rgba(12,9,7,.78),transparent);display:grid}
+.tile b{font:600 clamp(18px,1.6vw,22px)/1.3 Alexandria,sans-serif}
+.tile span{font-size:14px;color:rgba(255,255,255,.75)}
+.t1{grid-column:span 7;height:clamp(300px,38vw,540px)}
+.t2{grid-column:span 5;height:clamp(300px,38vw,540px)}
+.t3{grid-column:span 5;height:clamp(280px,30vw,440px)}
+.note-card{grid-column:span 7;display:flex;flex-direction:column;justify-content:center;gap:18px;padding:clamp(24px,4vw,64px);border:1px solid var(--line);border-radius:4px}
+.note-card h3{font-size:clamp(28px,3vw,44px)}
+.note-card p{margin:0;color:var(--mute);max-width:46ch}
+.note-card .btn{align-self:flex-start}
+.small{margin:24px 0 0;font-size:13px;color:var(--mute)}
+@media(max-width:820px){.ba{aspect-ratio:4/3}.t1,.t2,.t3,.note-card{grid-column:1/-1}.t2,.t3{height:auto;aspect-ratio:4/3}}
 </style>
-<section class="band work" id="work">
+<section class="band" id="work">
   <div class="wrap">
     <div class="head">
-      <h2>من أعمالنا</h2>
-      <p>اسحب الخط لترى الفرق بين الهيكل الخام والمساحة بعد التصميم.</p>
+      <h2 data-r><span class="lt">من</span> <span class="bd">أعمالنا</span></h2>
+      <p data-r style="--d:.1s">اسحب الخط لترى نفس الصالة قبل التشطيب وبعد التصميم والتأثيث.</p>
     </div>
-    <div class="ba" id="ba">
+    <div class="ba" id="ba" data-r>
       <img src="img/after.webp" alt="صالة المعيشة بعد التصميم والتأثيث" loading="lazy">
       <img class="before" src="img/before.webp" alt="نفس الصالة قبل التشطيب، هيكل خرساني فارغ" loading="lazy">
       <i class="handle"></i>
       <span class="tag tb">قبل</span><span class="tag ta">بعد</span>
       <input type="range" id="baR" min="0" max="100" value="50" dir="ltr" aria-label="مقارنة قبل وبعد">
     </div>
-    <div class="ba-cap"><span><b>صالة معيشة</b> في فيلا سكنية</span><span>تصميم، تشطيب، وتأثيث كامل</span></div>
-    <div class="grid">
-      <figure><img src="img/living.webp" alt="صالة معيشة بكنبة منحنية وجدار من خشب البلوط" loading="lazy"><figcaption><b>صالة معيشة</b><span>فيلا سكنية · تصميم وتأثيث</span></figcaption></figure>
-      <figure><img src="img/majlis.webp" alt="مجلس عربي معاصر بجلسات أرضية ونقوش نجدية" loading="lazy"><figcaption><b>مجلس رجال</b><span>فيلا سكنية · تصميم وتنفيذ</span></figcaption></figure>
-      <figure><img src="img/bedroom.webp" alt="جناح نوم رئيسي بجدار خشبي وإضاءة مخفية" loading="lazy"><figcaption><b>جناح نوم رئيسي</b><span>شقة · ديكور وتنسيق</span></figcaption></figure>
+    <div class="gal">
+      <figure class="tile t1" data-r><img src="img/majlis.webp" alt="مجلس عربي معاصر بجلسات أرضية ونقوش نجدية" loading="lazy"><figcaption><b>مجلس رجال</b><span>فيلا سكنية، تصميم وتنفيذ</span></figcaption></figure>
+      <figure class="tile t2" data-r style="--d:.12s"><img src="img/bedroom.webp" alt="جناح نوم رئيسي بجدار خشبي وإضاءة مخفية" loading="lazy"><figcaption><b>جناح نوم رئيسي</b><span>شقة، ديكور وتنسيق</span></figcaption></figure>
+      <figure class="tile t3" data-r><img src="img/living.webp" alt="تفاصيل صالة معيشة بكنبة منحنية وطاولة ترافرتين" loading="lazy"><figcaption><b>صالة معيشة</b><span>فيلا سكنية، تصميم وتأثيث</span></figcaption></figure>
+      <div class="note-card" data-r style="--d:.12s">
+        <h3><span class="lt">كل مشروع يبدأ من</span> <span class="bd">طريقة عيشك</span></h3>
+        <p>نسمع كيف تستخدم المكان، من يجلس فيه ومتى، ثم نرسم المساحة حولك. لهذا لا يتشابه مشروعان عندنا.</p>
+        <a class="btn ghost" href="#contact">احجز استشارة</a>
+      </div>
     </div>
-    <p class="note">نموذج تجريبي: الصور توضيحية، وتُستبدل بأعمال الاستوديو الحقيقية من لوحة التحكم.</p>
+    <p class="small">نموذج تجريبي: الصور توضيحية، وتُستبدل بأعمال الاستوديو الحقيقية من لوحة التحكم.</p>
   </div>
 </section>
 
 <style>
-.process h2{font-size:clamp(30px,3.4vw,44px);margin-bottom:40px}
-.steps4{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;counter-reset:s}
-.steps4 li{border-top:2px solid var(--ink);padding-top:20px}
-.steps4 li:first-child{border-color:var(--oak)}
-.steps4 b{display:block;font:600 19px/1.4 Alexandria,sans-serif;margin-bottom:8px}
-.steps4 span{color:var(--mute);font-size:15px}
-@media(max-width:820px){.steps4{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
-@media(max-width:480px){.steps4{grid-template-columns:minmax(0,1fr)}}
+.services{background:var(--trav);color:var(--tink)}
+.services .head p{color:#6c6156}
+.svc{list-style:none;margin:0;padding:0;border-top:1px solid rgba(29,25,21,.18)}
+.svc li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) auto;gap:12px 40px;align-items:center;padding:clamp(22px,2.6vw,34px) 0;border-bottom:1px solid rgba(29,25,21,.18);position:relative}
+.svc li::after{content:"";position:absolute;bottom:-1px;right:0;height:1px;width:0;background:#9a6534;transition:width .7s cubic-bezier(.2,.7,.2,1)}
+.svc li:hover::after{width:100%}
+.svc h3{font-size:clamp(26px,3vw,42px);font-weight:300;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.svc li:hover h3{transform:translateX(-10px)}
+.svc p{margin:0;color:#5f554b}
+.svc em{font-style:normal;font-size:14px;color:#7a6c5e;border:1px solid rgba(29,25,21,.22);border-radius:999px;padding:4px 14px;white-space:nowrap}
+@media(max-width:720px){.svc li{grid-template-columns:minmax(0,1fr) auto}.svc h3{grid-row:1;grid-column:1}.svc em{grid-row:1;grid-column:2;justify-self:end}.svc p{grid-row:2;grid-column:1/-1}}
 </style>
-<section class="band process" id="process">
+<section class="band services" id="services">
   <div class="wrap">
-    <h2>كيف نشتغل معك</h2>
-    <ol class="steps4">
-      <li><b>زيارة وقياس</b><span>نزور الموقع، نسمع احتياجك، ونأخذ المقاسات والصور.</span></li>
-      <li><b>تصور ثلاثي الأبعاد</b><span>نعرض لك المساحة قبل التنفيذ، ونعدّل حتى تعتمدها.</span></li>
-      <li><b>اختيار الخامات</b><span>عينات حقيقية للأرضيات والأقمشة والإضاءة، بأسعار واضحة.</span></li>
-      <li><b>تنفيذ وتسليم</b><span>نشرف على التنفيذ أسبوعيًا ونسلّمك المساحة جاهزة.</span></li>
+    <div class="head">
+      <h2 data-r><span class="lt">ماذا</span> <span class="bd">نصمم</span></h2>
+      <p data-r style="--d:.1s">للأفراد في منازلهم، وللشركات في مكاتبها ومحلاتها.</p>
+    </div>
+    <ul class="svc">
+      <li data-r><h3>تصميم داخلي سكني</h3><p>فلل وشقق ومجالس، من المخطط إلى الإضاءة والأثاث.</p><em>سكني</em></li>
+      <li data-r style="--d:.08s"><h3>مكاتب ومساحات تجارية</h3><p>مكاتب ومعارض ومطاعم بهوية تعكس علامتك التجارية.</p><em>تجاري</em></li>
+      <li data-r style="--d:.16s"><h3>ديكور وتنسيق أثاث</h3><p>اختيار القطع والألوان والإكسسوارات لمساحة قائمة.</p><em>سكني وتجاري</em></li>
+      <li data-r style="--d:.24s"><h3>إشراف وتنفيذ</h3><p>متابعة المقاولين والتشطيب حتى التسليم النهائي.</p><em>سكني وتجاري</em></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.proc{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;position:relative}
+.proc::before{content:"";position:absolute;top:7px;right:0;left:0;height:1px;background:var(--line)}
+.proc::after{content:"";position:absolute;top:7px;right:0;height:1px;width:0;background:var(--oak);transition:width 2.2s cubic-bezier(.4,.1,.2,1) .3s}
+.proc.in::after{width:100%}
+.proc li{padding-top:40px;position:relative}
+.proc li::before{content:"";position:absolute;top:0;right:0;width:15px;height:15px;border-radius:50%;background:var(--bg);border:1px solid var(--oak)}
+.proc h3{font-size:clamp(22px,2vw,28px);margin-bottom:10px}
+.proc p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:820px){.proc{grid-template-columns:minmax(0,1fr)}.proc::before,.proc::after{top:0;bottom:0;right:7px;left:auto;width:1px;height:auto}.proc::after{height:0;transition-property:height}.proc.in::after{width:1px;height:100%}.proc li{padding:0 40px 8px 0}.proc li::before{top:6px}}
+</style>
+<section class="band" id="process">
+  <div class="wrap">
+    <div class="head"><h2 data-r><span class="lt">كيف</span> <span class="bd">نشتغل معك</span></h2></div>
+    <ol class="proc" data-r>
+      <li><h3>زيارة وقياس</h3><p>نزور الموقع، نسمع احتياجك، ونأخذ المقاسات والصور.</p></li>
+      <li><h3>تصور ثلاثي الأبعاد</h3><p>تشوف المساحة قبل التنفيذ، ونعدّل حتى تعتمدها.</p></li>
+      <li><h3>اختيار الخامات</h3><p>عينات حقيقية للأرضيات والأقمشة والإضاءة، بأسعار واضحة.</p></li>
+      <li><h3>تنفيذ وتسليم</h3><p>نشرف على التنفيذ أسبوعيًا ونسلّمك المساحة جاهزة.</p></li>
     </ol>
   </div>
 </section>
 
 <style>
-.contact{background:var(--deep);color:#f3ece4}
-.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
-.contact h2{font-size:clamp(32px,4vw,52px)}
-.contact p{color:#c9bdb0;margin:16px 0 0;max-width:46ch}
-.contact .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.contact .btn.ghost{color:#f3ece4}
-.info{display:grid;gap:0;font-size:16px}
-.info div{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-top:1px solid #3a312a}
-.info div:last-child{border-bottom:1px solid #3a312a}
-.info span{color:#a99c8f}
-.info bdi{white-space:nowrap}
-footer{background:var(--deep);color:#8f8276;font-size:13px;padding:24px max(5vw,16px);border-top:1px solid #2c2520;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
-@media(max-width:820px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+.contact{position:relative;text-align:center;min-height:min(92svh,820px);display:grid;place-items:center;background:#0d0b0a url(img/after.webp) center/cover no-repeat;isolation:isolate}
+.contact::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to bottom,rgba(18,16,14,1),rgba(18,16,14,.62) 30%,rgba(18,16,14,.72) 70%,rgba(18,16,14,1))}
+.contact h2{font-size:clamp(46px,7vw,112px)}
+.contact .lead{color:rgba(241,235,227,.82);max-width:44ch;margin:22px auto 0;font-size:clamp(17px,1.4vw,19px)}
+.contact .btns{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:34px}
+.info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:clamp(48px,6vw,80px) auto 0;max-width:900px;border-top:1px solid var(--line)}
+.info div{padding:20px 12px;display:grid;gap:2px}
+.info div+div{border-inline-start:1px solid var(--line)}
+.info span{font-size:13px;color:var(--mute)}
+.info bdi,.info b{font-weight:500;white-space:nowrap}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:24px max(5vw,16px);font-size:13px;color:#857a6f;border-top:1px solid var(--line)}
+@media(max-width:620px){.info{grid-template-columns:minmax(0,1fr)}.info div+div{border-inline-start:0;border-top:1px solid var(--line)}}
 </style>
 <section class="band contact" id="contact">
   <div class="wrap">
-    <div>
-      <h2>خلّنا نبدأ بمساحتك</h2>
-      <p>أرسل لنا صور المكان أو المخطط، ونرجع لك بتصور مبدئي وموعد زيارة.</p>
-      <div class="btns"><a class="btn" href="https://wa.me/966500000000">تواصل عبر واتساب</a><a class="btn ghost" href="#process">طريقة العمل</a></div>
-    </div>
-    <div class="info">
+    <h2 data-r><span class="lt">خلّنا نبدأ</span> <span class="bd">بمساحتك</span></h2>
+    <p class="lead" data-r style="--d:.12s">أرسل لنا صور المكان أو المخطط، ونرجع لك بتصور مبدئي وموعد زيارة.</p>
+    <div class="btns" data-r style="--d:.22s"><a class="btn" href="https://wa.me/966500000000">تواصل عبر واتساب</a><a class="btn ghost" href="#process">طريقة العمل</a></div>
+    <div class="info" data-r style="--d:.3s">
       <div><span>واتساب</span><bdi dir="ltr">+966 50 000 0000</bdi></div>
       <div><span>البريد</span><bdi dir="ltr">hello@masaha.sa</bdi></div>
-      <div><span>ساعات العمل</span><span>الأحد إلى الخميس، ٩ص إلى ٦م</span></div>
+      <div><span>ساعات العمل</span><b>الأحد إلى الخميس، ٩ص إلى ٦م</b></div>
     </div>
   </div>
 </section>
@@ -251,29 +304,45 @@ footer{background:var(--deep);color:#8f8276;font-size:13px;padding:24px max(5vw,
 <script>
 {
 const mobile = matchMedia('(max-width: 760px)').matches;
-const N = mobile ? 96 : 128;
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const N = 192;
+const set = mobile ? 'm' : 'd';
 const story = document.getElementById('story');
 const cv = document.getElementById('cv');
 const ctx = cv.getContext('2d');
 const nav = document.getElementById('nav');
 const bar = document.getElementById('bar');
+const veil = document.getElementById('veil');
 const loadEl = document.getElementById('load');
-const caps = [...document.querySelectorAll('.cap')].map(el => ({el, a: +el.dataset.a, b: +el.dataset.b}));
 const stepEls = [...document.querySelectorAll('.steps span')];
-const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const set = mobile ? 'm' : 'd';
-const frames = new Array(N);
-let loaded = 0, dirty = true, target = 0, cur = 0;
-
 const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
-const src = i => 'f/' + set + '/' + String(i + 1).padStart(3, '0') + '.webp';
+const F0 = 0.06, F1 = 0.87;
 
-// load order: ends first, then coarse-to-fine so scrubbing works early
-const order = [];
-const seen = new Set();
+// split caption lines into words; each caption animates its own words
+const caps = [...document.querySelectorAll('.cap')].map(el => {
+  const parts = [];
+  el.querySelectorAll('.ln').forEach(ln => {
+    const words = ln.textContent.trim().split(/\s+/);
+    ln.textContent = '';
+    words.forEach((w, i) => {
+      const s = document.createElement('span');
+      s.className = 'w'; s.textContent = w;
+      ln.appendChild(s);
+      if (i < words.length - 1) ln.appendChild(document.createTextNode(' '));
+      parts.push(s);
+    });
+  });
+  el.querySelectorAll('.sw').forEach(s => parts.push(s));
+  return {el, a: +el.dataset.a, b: +el.dataset.b, parts};
+});
+
+// frames, loaded coarse to fine so scrubbing works before everything arrives
+const frames = new Array(N);
+let loaded = 0, dirty = true;
+const order = [], seen = new Set();
 const push = i => { if (i >= 0 && i < N && !seen.has(i)) { seen.add(i); order.push(i); } };
 push(0); push(N - 1);
-for (const step of [24, 12, 6, 3, 1]) for (let i = 0; i < N; i += step) push(i);
+for (const st of [32, 16, 8, 4, 2, 1]) for (let i = 0; i < N; i += st) push(i);
 let next = 0;
 function loadOne() {
   if (next >= order.length) return;
@@ -282,53 +351,44 @@ function loadOne() {
   im.decoding = 'async';
   im.onload = () => { frames[i] = im; loaded++; dirty = true; progress(); loadOne(); };
   im.onerror = () => { loaded++; progress(); loadOne(); };
-  im.src = src(i);
+  im.src = 'f/' + set + '/' + String(i + 1).padStart(3, '0') + '.webp';
 }
 function progress() {
-  const pc = Math.round(loaded / N * 100);
-  loadEl.textContent = 'تجهيز المشهد ' + pc.toLocaleString('ar-SA') + '٪';
+  loadEl.textContent = 'تجهيز المشهد ' + Math.round(loaded / N * 100).toLocaleString('ar-SA') + '٪';
   if (loaded >= N) loadEl.style.opacity = 0;
 }
 for (let k = 0; k < 6; k++) loadOne();
-
 function nearest(i) {
   if (frames[i]) return frames[i];
-  for (let d = 1; d < N; d++) {
-    if (frames[i - d]) return frames[i - d];
-    if (frames[i + d]) return frames[i + d];
-  }
+  for (let d = 1; d < N; d++) { if (frames[i - d]) return frames[i - d]; if (frames[i + d]) return frames[i + d]; }
   return null;
 }
 
 function size() {
   const dpr = Math.min(window.devicePixelRatio || 1, 2);
-  const w = cv.clientWidth, h = cv.clientHeight;
-  cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr);
+  cv.width = Math.round(cv.clientWidth * dpr); cv.height = Math.round(cv.clientHeight * dpr);
   dirty = true;
 }
 const ro = new ResizeObserver(size);
 ro.observe(cv);
 
+let target = 0;
 function measure() {
   const r = story.getBoundingClientRect();
-  const run = story.offsetHeight - innerHeight;
-  target = clamp(-r.top / run);
+  target = clamp(-r.top / (story.offsetHeight - innerHeight));
   nav.classList.toggle('solid', r.bottom < 80);
 }
 addEventListener('scroll', measure, {passive: true});
 addEventListener('resize', measure);
 
-// blend two neighbouring frames so the motion stays continuous between samples
-function draw(p) {
-  const f = clamp((p - 0.07) / 0.80);
-  const pos = f * (N - 1);
-  const i0 = Math.floor(pos), t = pos - i0;
+function draw(fr) {
+  const i0 = Math.floor(fr), t = fr - i0;
   const a = nearest(i0);
   if (!a) return;
-  const b = (t > 0.02 && frames[Math.min(i0 + 1, N - 1)]) || null;
+  const b = t > 0.01 ? frames[Math.min(i0 + 1, N - 1)] : null;
+  const f = fr / (N - 1);
   const W = cv.width, H = cv.height, iw = a.naturalWidth, ih = a.naturalHeight;
-  const zoom = mobile ? 1 : 1 + 0.06 * f;
-  const s = Math.max(W / iw, H / ih) * zoom;
+  const s = Math.max(W / iw, H / ih) * (mobile ? 1 : 1.02 + 0.05 * f);
   const dw = iw * s, dh = ih * s;
   const fx = mobile ? 0.5 - 0.42 * Math.sin(f * Math.PI * 2) : 0.5;
   const dx = -(dw - W) * fx, dy = -(dh - H) * 0.5;
@@ -337,35 +397,58 @@ function draw(p) {
   if (b && b !== a) { ctx.globalAlpha = t; ctx.drawImage(b, dx, dy, dw, dh); ctx.globalAlpha = 1; }
 }
 
-function ui(p) {
+const t0 = performance.now();
+function ui(p, now) {
+  const intro = reduce ? 1 : clamp((now - t0) / 1600);
   for (const c of caps) {
-    const o = (c.a < 0 ? 1 : clamp((p - c.a) / 0.03)) * clamp((c.b - p) / 0.03);
-    c.el.style.opacity = o.toFixed(3);
-    c.el.style.transform = 'translateY(' + ((1 - o) * 18).toFixed(1) + 'px)';
-    c.el.style.pointerEvents = o > 0.5 ? 'auto' : 'none';
+    const out = clamp((c.b - p) / 0.035);
+    const len = c.b - c.a;
+    const local = c.a < 0 ? p / c.b : clamp((p - c.a) / len);
+    const drift = reduce ? 0 : (0.5 - local) * (c.a < 0 ? 0 : 70) - (1 - out) * 50;
+    c.el.style.transform = 'translate3d(0,' + drift.toFixed(1) + 'px,0)';
+    let any = 0;
+    c.parts.forEach((s, i) => {
+      const w = c.a < 0 ? clamp(intro * 2.2 - i * 0.28) : clamp((p - c.a - i * 0.006) / 0.03);
+      const o = w * out;
+      any = Math.max(any, o);
+      const y = (1 - w) * 46;
+      s.style.opacity = o.toFixed(3);
+      s.style.transform = 'translate3d(0,' + y.toFixed(1) + 'px,0)';
+      if (!mobile) s.style.filter = o > 0.98 ? 'none' : 'blur(' + ((1 - w) * 10 + (1 - out) * 8).toFixed(1) + 'px)';
+    });
+    c.el.style.setProperty('--o', any.toFixed(3));
+    c.el.style.pointerEvents = any > 0.6 ? 'auto' : 'none';
   }
-  const f = clamp((p - 0.07) / 0.80);
-  const st = f < 0.2 ? 0 : f < 0.5 ? 1 : 2;
+  const f = clamp((p - F0) / (F1 - F0));
+  const st = f < 0.25 ? 0 : f < 0.5 ? 1 : 2;
   stepEls.forEach((el, i) => el.classList.toggle('on', i === st));
   bar.style.width = (f * 100).toFixed(1) + '%';
+  veil.style.opacity = (clamp((p - 0.86) / 0.07) * 0.62).toFixed(3);
 }
 
-let last = -1;
-function tick() {
-  cur += (target - cur) * (reduce ? 1 : 0.14);
-  if (Math.abs(target - cur) < 0.0002) cur = target;
-  if (dirty || Math.abs(cur - last) > 0.00005) {
-    draw(cur); ui(cur);
-    last = cur; dirty = false;
-  }
+// the film chases the scroll at a capped speed, so it plays like video instead of jumping
+let fr = 0, ps = 0, lastF = -1, lastP = -1;
+function tick(now) {
+  const tf = clamp((target - F0) / (F1 - F0)) * (N - 1);
+  const d = tf - fr;
+  fr += reduce ? d : clamp(d * 0.085, -1.6, 1.6);
+  if (Math.abs(tf - fr) < 0.002) fr = tf;
+  ps += reduce ? target - ps : (target - ps) * 0.1;
+  if (Math.abs(target - ps) < 0.00005) ps = target;
+  if (dirty || Math.abs(fr - lastF) > 0.001) { draw(fr); lastF = fr; dirty = false; }
+  if (Math.abs(ps - lastP) > 0.00002 || now - t0 < 1800) { ui(ps, now); lastP = ps; }
   requestAnimationFrame(tick);
 }
 measure(); size();
 requestAnimationFrame(tick);
 
-const ba = document.getElementById('ba');
-const baR = document.getElementById('baR');
+// before / after
+const ba = document.getElementById('ba'), baR = document.getElementById('baR');
 baR.addEventListener('input', () => ba.style.setProperty('--x', baR.value + '%'));
+
+// reveal on entering the screen
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold: 0.18, rootMargin: '0px 0px -6% 0px'});
+document.querySelectorAll('[data-r]').forEach(el => io.observe(el));
 }
 </script>
 </body>
